@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+
+body {
+    background: #e9e3dc;
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+
+nav .container {
+    width: 100%;
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+nav ul {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+
+}
+
+.heroinfo h1 {
+    color: #241400;
+    font-size: 36px;
+}
+
+.heroinfo p {
+    color: #241400;
+    width: 300px;
+    font-size: 15px;
+    line-height: 20px;
+
+}
+
+.heroinfo button {
+    background-color: #E16A00;
+    color: aliceblue;
+    border: none;
+    padding: 10px;
+
+}
+
+/* .heroimg {
+    width: 50%;
+    margin-right: 15%; */
+
+}
+
+.hero .container {
+    display: flex;
+}
+
+.containerOne {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 90px;
+    margin-bottom: 100px;
+
+}
+
+.main {
+    margin-bottom: 70px;
+    font-size: 25px;
+}
+
+.container h2 {
+    margin-bottom: 50px;
+}
+
+
+.box h5 {
+    font-size: 18px;
+}
+
+.container h4 {
+    font-size: 15px;
+}
+
+.container h5 {
+    margin-bottom: 10px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    justify-content: center;
+    background-color: #FFFFFF;
+
+}
+
+.box {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 400px;
+    /* hammasiga bir xil balandlik */
+}
+
+.box-bootom {
+    margin: auto;
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #E16A00;
+    color: white;
+    border: none;
+}
+
+.card i {
+    color: #E16A00;
+}
+
+.card {
+    margin-bottom: 80px;
+}
+
+.present {
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+/* Kartochkalar */
+.menu-item {
+    background: #f1f1f1;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* umumiy blok */
+.info-section {
+    background: #e9e3dc;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* sarlavha */
+.title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #2b1a0d;
+}
+
+/* statistikalar */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.stat h3 {
+    font-size: 48px;
+    margin: 0;
+    color: #2b1a0d;
+}
+
+.stat p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #5c4a3d;
+}
+
+/* matn */
+.description {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    font-size: 14px;
+    color: #5c4a3d;
+    line-height: 1.6;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.iconsection {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.footer {
+    background: #4b2400;
+    color: #fff;
+    padding: 50px 20px 20px;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-logo h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.footer-logo p {
+    font-size: 12px;
+    color: #c9b3a1;
+}
+
+.footer-col h4 {
+    margin-bottom: 10px;
+}
+
+.footer-col p {
+    margin: 5px 0;
+    color: #c9b3a1;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footer-col p:hover {
+    color: #fff;
+}
+
+.footer-contact .phone {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.footer-contact button {
+    background: transparent;
+    border: 1px solid #ff8c00;
+    color: #ff8c00;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.footer-contact button:hover {
+    background: #ff8c00;
+    color: #fff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #6b3a12;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: #c9b3a1;
+}
